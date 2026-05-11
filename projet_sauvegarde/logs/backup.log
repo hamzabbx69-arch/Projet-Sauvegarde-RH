@@ -1,0 +1,6 @@
+tar: Removing leading `/' from member names
+[Tue May  5 16:55:36 UTC 2026] SUCCÈS: /tmp/test_backup/html sauvegardé dans backup_html_20260505_165536.tar.gz
+tar: Removing leading `/' from member names
+[Tue May  5 16:55:36 UTC 2026] SUCCÈS: /tmp/test_backup/etc sauvegardé dans backup_etc_20260505_165536.tar.gz
+[Tue May  5 17:05:09 UTC 2026] CORROMPU: backup_etc_20260505_165536.tar.gz.md5 échoué!
+[Tue May  5 17:05:09 UTC 2026] CORROMPU: backup_html_20260505_165536.tar.gz.md5 échoué!
